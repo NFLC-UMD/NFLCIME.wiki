@@ -13,11 +13,17 @@ NFLCIME will have at least four examples
 3. Migrate changes from Bloom
 Areas of the NFLCIME core were modified to support the UMD Bloom project. Unfortunately, these changes broke the simple textarea examples. Changes from Bloom will be carefully merged back into NFLCIME, and modified as required to not break the textarea use-cases.
 
-4. Document NFLCIME with JSDuck
+5. Document NFLCIME with JSDuck
 We will create robust API documentation for NFLCIME that links to the working examples and contains a guide for getting started with the product.
 
-5. Create a Build Process
+6. Create a Build Process
 We will use grunt to minify and compress all libraries in order to reduce download times for the toolkit.
+
+7. Create a jsfiddle or codepen page which illustrates, to the extent possible within a single page, the functionality of the keyboards integrated with TinyMCE and ExtJS 5.
+
+8. Provide documentation on the GitHub wiki on the basic code structure and how to install, extend, test, and run a build to concatenate and minify the code. Include a list of use cases for testing.
+
+9. Define a series of unit tests.
 
 
  
