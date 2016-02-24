@@ -5,10 +5,10 @@ NFLCIME has a relatively flat file system. During this phase of the project we w
 
 2. Create working examples
 NFLCIME will have at least four examples
-+ A simple textarea supporting multiple language selection via a select box
-+ Multiple textareas that are hardcoded to support a specific language
-+ An Ext JS 4 app with TinyMCE 4, the ICE version control plugin, and language switching
-+ An Ext JS 5 app with TinyMCE 4 and the ICE version control plugin, and language switching
+  + A simple textarea supporting multiple language selection via a select box
+  + Multiple textareas that are hardcoded to support a specific language
+  + An Ext JS 4 app with TinyMCE 4, the ICE version control plugin, and language switching
+  + An Ext JS 5 app with TinyMCE 4 and the ICE version control plugin, and language switching
 
 
  
