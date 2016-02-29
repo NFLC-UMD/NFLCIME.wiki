@@ -27,6 +27,8 @@ Describe the basic code structure and how to install, extend, test, and run a bu
 
 9. Define a series of unit tests (optional)
 
+10. Read supported language list from external .json file
+
 
  
 
