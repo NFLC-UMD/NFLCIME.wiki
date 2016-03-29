@@ -1,6 +1,6 @@
 # NFLCIME 1.1 Development Plan
 
-1. Refactor directory structure (completed)
+1. Refactor directory structure (completed) 
  NFLCIME has a relatively flat file system. During this phase of the project we will separate the core JavaScript files from the data files (keyboard mappings and keyboard UIs). 
 
 2. Create working examples   
