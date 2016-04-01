@@ -8,7 +8,8 @@ Key mappings are stored in the nflcime/packages/kb folder as javascript files. Y
 
 To edit a key mapping, simply input the name of the file from the nflcime/packages/kb folder that you want to edit and press the [load] button. The mappings will automatically appear on the virtual keyboard as illustrated by the following screenshot:
 
-{@img keyboardeditor.png Editing Keyboard Mappings}
+![Adding Keyboard Mappings](https://rawgit.com/NFLC-UMD/NFLCIME/master/guides/addlanguage/keyboardeditor.png)
+
 
 To assign a character to a key, complete the following steps:  
 
